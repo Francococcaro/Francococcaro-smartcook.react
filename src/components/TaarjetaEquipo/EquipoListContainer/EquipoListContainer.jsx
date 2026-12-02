@@ -1,22 +1,20 @@
+
+
 import { EquipoList } from "../EquipoList/EquipoList";
 import styles from "./EquipoListContainer.module.css";
 import { useState, useEffect } from "react";
 
+import { readEquipo } from "../../../services/equipoSevice";
+
 export function EquipoListContainer({ Mensaje }) {
-  const [equipos, setEquipos] = useState([]);
+  const [equipo, setEquipo] = useState([]);
   const [error, setError] = useState(null);
   const [cargando, setCargando] = useState(true);
 
   useEffect(() => {
-    fetch("/data/nosotros.json")
-      .then((respuesta) => {
-        if (!respuesta.ok) {
-          throw new Error("No se pudo cargar la información de los productos");
-        }
-        return respuesta.json();
-      })
+    readEquipo()
       .then((datos) => {
-        setEquipos(datos);
+        setEquipo(datos);
       })
       .catch((error) => {
         setError(error.message);
@@ -37,8 +35,11 @@ export function EquipoListContainer({ Mensaje }) {
     <>
       <h2 className={styles.subtitulo}>{Mensaje}</h2>
       <div className={styles.equipo}>
-        <EquipoList equipo={equipos} />
+        <EquipoList equipo={equipo} />
       </div>
     </>
   );
 }
+
+
+

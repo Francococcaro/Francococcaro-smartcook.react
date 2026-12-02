@@ -65,9 +65,9 @@ export const AuthProvider = ({ children }) => {
   // Crear el objeto 'value' con TODAS las funciones definidas
   const value = {
     user,
-    loading, // Es buena práctica pasar el estado de carga también
+    loading, 
     signup,
-    login, // Ahora 'login' sí existe y se puede pasar
+    login, 
     logout,
   };
   // Retornar el Provider, asegurándonos de no renderizar hasta que cargue

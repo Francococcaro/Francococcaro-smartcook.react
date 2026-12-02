@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { getAuth, signInWithEmailAndPassword } from "firebase/auth";
 import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 const Login = () => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -27,7 +28,7 @@ const Login = () => {
   };
   return (
     <div>
-      <h2>Iniciar Sesión</h2>
+      <h2>Iniciar Sesión</h2><br />
       <form onSubmit={handleLogin} className="FormularioLogin">
         <input
           type="email"
@@ -42,8 +43,10 @@ const Login = () => {
           onChange={(e) => setPassword(e.target.value)}
         />
         <button type="submit">Ingresar</button>
-      </form>
-      {/*<p>¿No tenés una cuenta? <Link to="/registro">Registrate aquí</Link></p>*/}
+      </form><br />
+      <p>¿No tenés una cuenta? <Link to="/registro">
+        Registrate aquí
+      </Link></p>
     </div>
   );
 };

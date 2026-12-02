@@ -10,7 +10,7 @@ export function ItemList({ productos, favoritos, setFavoritos, cantidades, setCa
           {...prod}
           favorito={favoritos[prod.id]}
           setFavoritos={setFavoritos}
-          cantidad={cantidades[prod.id] || 0}
+          cantidad={cantidades[prod.id] || 1}
           setCantidades={setCantidades}
         />
       ))}

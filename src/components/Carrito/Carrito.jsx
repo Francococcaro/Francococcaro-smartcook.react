@@ -1,6 +1,7 @@
 import styles from "./Carrito.module.css";
 import { useCart } from "../../context/CartContext.jsx";
-export function Carrito({children}) {
+
+export function Carrito({}) {
   const { cart, clearCart, getCartQuantity, getCartTotal, clearItem } = useCart();
 
   // 1. Condición temprana si el carrito está vacío
@@ -35,6 +36,7 @@ export function Carrito({children}) {
       <h3>Total de Items: {getCartQuantity()}</h3>
       <h3>Total a pagar: ${getCartTotal()}</h3>
       <button onClick={clearCart}>Vaciar Carrito</button>
+      <button>Pagar</button>
     </div>
   );
 }

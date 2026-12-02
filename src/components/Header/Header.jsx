@@ -55,7 +55,7 @@ function Header() {
           </>
         ) : (
           <li>
-            <Link to="/login">Login</Link>
+            <Link to="/login" className={styles.a}>Login</Link>
           </li>
         )}
       </nav>

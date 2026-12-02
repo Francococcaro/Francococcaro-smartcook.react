@@ -13,6 +13,7 @@ export const readProductos = () => {
     });
 };
 
+// En este archivo se encuentran las funciones para crear, actualizar y eliminar productos.
 export const crearProducto = async (producto) => {
     const { id, ...datosProducto } = producto;
 

@@ -1,6 +1,7 @@
-/*import { useState } from "react";
+import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { getAuth, createUserWithEmailAndPassword } from "firebase/auth";
+
 const Registro = () => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -71,4 +72,4 @@ const Registro = () => {
 };
 
 
-export default Registro;*/
+export default Registro;

@@ -17,6 +17,15 @@ export const CartProvider = ({ children }) => {
 
   const addToCart = (product, quantity) => {
     const itemInCart = cart.find((item) => item.id === product.id);
+    const currentQuantity = itemInCart ? itemInCart.quantity : 0;
+
+    if (currentQuantity + quantity > product.stock) {
+      alert(
+        `No puedes agregar más de ${product.stock} unidades de ${product.nombre}.`,
+      );
+      return; // Detiene la función y no modifica el carrito
+    }
+
     if (itemInCart) {
       const updatedCart = cart.map((item) =>
         item.id === product.id

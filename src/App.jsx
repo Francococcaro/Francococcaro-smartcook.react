@@ -11,6 +11,7 @@ import Gestion from "./components/Gestion/Gestion.jsx";
 import GestionCupones from "./components/GestionCupones/GestionCupones.jsx";
 
 import Login from "./components/Login/Login.jsx";
+import Registro from "./components/Registro/Registro.jsx";
 
 //import Registro from "./components/Registro/Registro.jsx";
 import ProtectedRoute from "./components/ProtectedRoute/ProtectedRoute.jsx";
@@ -27,7 +28,7 @@ function App() {
         <Route path="/cupones" element={<GestionCupones />} />
         <Route path="*" element={<h1>Página no encontrada</h1>} />
         <Route path="/login" element={<Login />} />
-        {/*<Route path="/registro" element={<Registro />} />*/}
+        <Route path="/registro" element={<Registro />} />
         <Route path="/gestion" element={<ProtectedRoute rolesPermitidos={['admin']}><Gestion /></ProtectedRoute>}/>
       </Route>
     </Routes>
