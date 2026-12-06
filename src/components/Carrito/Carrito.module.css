@@ -2,10 +2,12 @@
   padding: 20px;
   text-align: center;
 }
+
 .p {
   padding: 20px;
   text-align: center;
 }
+
 .Carrito {
   display: flex;
   flex-direction: column;
@@ -15,11 +17,24 @@
   height: 100%;
   margin: 20px;
 }
+
+.Carrito h2 {
+  margin-bottom: 20px;
+}
+
+.Carrito p {
+  margin-bottom: 20px;
+}
+
+.Carrito button {
+  margin-top: 20px;
+}
+
 .CartItem {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between;
   padding: 20px;
   background-color: #dcf2ff;
   width: 100%;
@@ -27,27 +42,34 @@
   margin: 20px;
   border-radius: 10px;
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
-  justify-content: space-between; /* Distribuye el espacio entre imagen, datos y botón */
-  gap: 20px; /* Espaciado general entre los bloques principales */
+  gap: 20px;
 }
+
+.CartItem button {
+  margin-top: 10px;
+}
+
 .CartItemImage {
   width: 100px;
   height: 100px;
   object-fit: cover;
   margin-bottom: 10px;
 }
-.CartItemDetails {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 10px; /* Espaciado entre los elementos de detalles */
-  flex: 1; /* Permite que los detalles ocupen el espacio disponible */
-}
 .eliminar {
-    background-color: #c0392b;
-    color: white;
-    border: none;
-    padding: 0.4rem 0.75rem;
-    border-radius: 4px;
-    cursor: pointer;
+  background-color: #c0392b;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.75rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.pagoContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
 }
