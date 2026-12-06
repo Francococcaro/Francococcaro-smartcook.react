@@ -9,7 +9,7 @@ const ProtectedRoute = ({ children, rolesPermitidos }) => {
   }
   // Si no hay un usuario autenticado O si su rol no está incluido en la lista de roles permitidos, redirigimos al login.
   if (!user || (rolesPermitidos && !rolesPermitidos.includes(user.rol))) {
-    return <Navigate to="/panel-gestion" />;
+    return <Navigate to="/" />;
   }
 // Si hay un usuario, renderizamos el componente hijo que está siendo protegido.
 return <>{children}</>;
