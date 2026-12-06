@@ -1,0 +1,33 @@
+.panel {
+  padding: 20px; 
+}
+
+.navegacion {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.boton {
+  padding: 10px 20px;
+  text-decoration: none;
+  background-color: #e0e0e0;
+  color: #333;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.boton:hover {
+  background-color: #d0d0d0;
+}
+
+.activo {
+  background-color: #007bff;
+  color: white;
+}
+
+.contenido {
+  margin-top: 20px;
+}

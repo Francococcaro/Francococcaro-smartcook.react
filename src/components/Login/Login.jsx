@@ -17,7 +17,7 @@ const Login = () => {
         const user = userCredential.user;
         console.log("Usuario logueado:", user);
         alert("¡Inicio de sesión exitoso!");
-        navigate("/gestion"); 
+        navigate("/panel-gestion");
       })
       .catch((error) => {
         const errorCode = error.code;

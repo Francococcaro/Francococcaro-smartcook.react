@@ -1,8 +1,16 @@
 import styles from "./Carrito.module.css";
 import { useCart } from "../../context/CartContext.jsx";
+import { useNavigate } from "react-router-dom";
 
 export function Carrito({}) {
   const { cart, clearCart, getCartQuantity, getCartTotal, clearItem } = useCart();
+  const navigate = useNavigate();
+
+  const manejarPago = () => {
+    alert("¡Los productos se pagaron con éxito!");
+    navigate("/");
+    clearCart();
+  }
 
   // 1. Condición temprana si el carrito está vacío
   if (cart.length === 0) {
@@ -13,6 +21,8 @@ export function Carrito({}) {
       </div>
     );
   }
+
+  
 
   // 2. Renderizado normal cuando el carrito SI tiene productos
   return (
@@ -36,7 +46,7 @@ export function Carrito({}) {
       <h3>Total de Items: {getCartQuantity()}</h3>
       <h3>Total a pagar: ${getCartTotal()}</h3>
       <button onClick={clearCart}>Vaciar Carrito</button>
-      <button>Pagar</button>
+      <button onClick={manejarPago}>Pagar</button>
     </div>
   );
 }

@@ -33,9 +33,6 @@ function Header() {
         <Link to="/nosotros" className={styles.a}>
           Nosotros
         </Link>
-        <Link to="/cupones" className={styles.a}>
-          Cupones
-        </Link>
         <Link to="/carrito" className={styles.carrito}>
           🛒 {totalItems > 0 && <span>{totalItems}</span>}
         </Link>
@@ -45,8 +42,8 @@ function Header() {
             {/* Mostrar Gestion SOLO si el usuario es admin */}
             {user.rol === "admin" && (
               <li>
-                <Link to="/gestion" className={styles.a}>
-                  Gestion de Productos
+                <Link to="/panel-gestion" className={styles.a}>
+                  Gestiones
                 </Link>
               </li>
             )}
