@@ -1,30 +1,95 @@
 .lista {
-    list-style: none;
-    padding: 0;
-    display: grid;
-    gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 auto 2rem auto;
+  max-width: 700px;
+  width: 100%;
+  display: grid;
+  gap: 0.85rem;
 }
 
 .item {
-    display: flex;
-    justify-content: space-between;
-    gap: 1rem;
-    padding: 0.75rem;
-    border: 1px solid #ddd;
-    border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background-color: #f4f7f6;
+  border: 1px solid #d0e8f5;
+  border-left: 5px solid #2980b9;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.item:hover {
+  background-color: #dcf2ff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
 }
 
 .info {
-    display: flex;
-    gap: 1rem;
-    flex-wrap: wrap;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  color: #184E52;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* Destaca el código o porcentaje si usas <strong> o <span> dentro de .info */
+.info strong {
+  color: #184E52;
+  font-size: 1.05rem;
+}
+
+.info span {
+  background-color: #dcf2ff;
+  color: #2980b9;
+  font-weight: bold;
+  padding: 0.25rem 0.65rem;
+  border-radius: 20px;
+  border: 1px solid #bde0f5;
+  font-size: 0.9rem;
+}
+
+.item:hover .info span {
+  background-color: #ffffff;
 }
 
 .eliminar {
-    background-color: #c0392b;
-    color: white;
-    border: none;
-    padding: 0.4rem 0.75rem;
-    border-radius: 4px;
-    cursor: pointer;
+  background-color: #c0392b;
+  color: white;
+  border: none;
+  padding: 0.5rem 0.9rem;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  flex-shrink: 0;
+}
+
+.eliminar:hover {
+  background-color: #e74c3c;
+  transform: translateY(-1px);
+}
+
+/* --- Responsive para celulares --- */
+@media (max-width: 550px) {
+  .item {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+    gap: 0.75rem;
+  }
+
+  .info {
+    justify-content: center;
+    gap: 0.6rem;
+  }
+
+  .eliminar {
+    width: 100%;
+  }
 }

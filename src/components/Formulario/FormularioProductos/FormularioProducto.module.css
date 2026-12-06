@@ -1,31 +1,111 @@
-.FormularioProducto{
-    display: flex;
-    flex-direction: column;
-    max-width: 28rem;
-    margin: 3rem auto;
-    padding: 1.5rem;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    gap: 16px;
-    background-color: #dcf2ff;
-    align-items: normal;
+.FormularioProducto {
+  display: flex;
+  flex-direction: column;
+  max-width: 32rem;
+  width: 100%;
+  margin: 2rem auto;
+  padding: 2rem;
+  border: 1px solid #bde0f5;
+  border-top: 5px solid #184E52;
+  border-radius: 12px;
+  gap: 14px;
+  background-color: #dcf2ff;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
 }
 
-.formulario {
-    display: flex;
-    flex-direction: column;
-    max-width: 24rem;
-    margin: 3rem auto;
-    padding: 1.5rem;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    gap: 16px;
-    background-color: #dcf2ff;
-    align-items: normal;
+.FormularioProducto h2,
+.FormularioProducto h3 {
+  margin: 0 0 8px 0;
+  text-align: center;
+  color: #184E52;
 }
 
-.formulario div {
-    display: flex;
-    flex-direction: column;
-    gap: 0.25rem;
+.FormularioProducto label {
+  font-weight: 600;
+  color: #184E52;
+  font-size: 0.95rem;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.FormularioProducto input[type="text"],
+.FormularioProducto input[type="number"],
+.FormularioProducto textarea {
+  padding: 0.65rem 0.85rem;
+  border: 1px solid #a8d5f0;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  background-color: #ffffff;
+  color: #333;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.FormularioProducto textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.FormularioProducto input:focus,
+.FormularioProducto textarea:focus {
+  outline: none;
+  border-color: #2980b9;
+  box-shadow: 0 0 0 3px rgba(41, 128, 185, 0.2);
+}
+
+.FormularioProducto input:disabled {
+  background-color: #e9ecef;
+  color: #6c757d;
+  cursor: not-allowed;
+}
+
+/* Alineación horizontal para el checkbox de Oferta */
+.FormularioProducto input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #184E52;
+  cursor: pointer;
+}
+
+.FormularioProducto button[type="submit"] {
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.2rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.FormularioProducto button[type="submit"]:hover {
+  background-color: #2ecc71;
+  transform: translateY(-1px);
+}
+
+/* Botón secundario (Cancelar edición) */
+.FormularioProducto button[type="button"] {
+  background-color: #c0392b;
+  color: white;
+  border: none;
+  padding: 0.65rem 1.2rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.FormularioProducto button[type="button"]:hover {
+  background-color: #e74c3c;
+}
+
+@media (max-width: 500px) {
+  .FormularioProducto {
+    padding: 1.25rem;
+    margin: 1.5rem auto;
+  }
 }

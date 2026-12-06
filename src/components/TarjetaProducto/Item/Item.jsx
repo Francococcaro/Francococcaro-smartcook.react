@@ -72,7 +72,9 @@ export function Item({
           ? "Todavía no agregaste elementos"
           : `Tenés ${getCantidadActual(id)} items en el carrito de este producto`}
       </span>
-      <Link to={`/productos/${id}`}>Detalle Producto...</Link>
+      <Link to={`/productos/${id}`} className={styles.Link}>
+        Detalle Producto...
+      </Link>
     </div>
   );
 }

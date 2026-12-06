@@ -1,47 +1,84 @@
 .Item {
   display: flex;
   flex-direction: column;
-  flex-wrap: wrap;
   align-items: center;
-  justify-content: center;
-  margin: 10px 0;
+  justify-content: space-between;
+  padding: 20px;
+  margin: 15px;
   text-align: center;
-  align-content: space-around;
-  border-radius: 10px;
+  border-radius: 12px;
   list-style: none;
   background-color: #dcf2ff;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease;
-  width: 400px;
+  color: #333;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  max-width: 340px;
 }
+
 .Item:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.18);
 }
 .li_img {
-  width: 300px;
-  object-fit: cover; /* Evita que la imagen se estire o se deforme */
-  display: block; /* Elimina espacios en blanco no deseados debajo de la imagen */
+  width: 100%;
+  max-width: 280px;
+  height: 220px; /* Altura fija para que todas las tarjetas queden alineadas */
+  object-fit: cover;
+  border-radius: 8px;
+  background-color: white;
+  margin-bottom: 12px;
+  display: block;
 }
-button {
+.Item button {
   background-color: #f9cbc4;
-  color: black;
-  padding: 5px;
-  margin: 5px;
-  border-radius: 5px;
+  color: #333;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 8px 14px;
+  margin: 6px;
+  border-radius: 6px;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
 }
+
+.Item button:hover:not(:disabled) {
+  background-color: #f5b5ab;
+  transform: translateY(-1px);
+}
+
+.Item button:disabled {
+  background-color: #e0e0e0;
+  color: #888;
+  cursor: not-allowed;
+}
+
 .btn_control {
   width: 40px;
+  padding: 8px 0 !important;
 }
 .Link {
-  background-color: #f9cbc4;
-  color: black;
-  padding: 5px;
-  margin: 5px;
-  border-radius: 5px;
+  display: inline-block;
+  color: #333;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 8px 14px;
+  margin: 6px;
+  border-radius: 6px;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 0.9rem;
+  font-weight: bold;
   text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.Link:hover {
+  background-color: #f5b5ab;
+  transform: translateY(-1px);
+}
+@media (max-width: 400px) {
+  .Item {
+    margin: 10px auto;
+    padding: 15px;
+  }
 }

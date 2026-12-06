@@ -1,12 +1,77 @@
-.FormularioCupones{
-    display: flex;
-    flex-direction: column;
-    max-width: 28rem;
-    margin: 3rem auto;
-    padding: 1.5rem;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    gap: 16px;
-    background-color: #dcf2ff;
-    align-items: normal;
+.FormularioCupones {
+  display: flex;
+  flex-direction: column;
+  max-width: 30rem;
+  width: 100%;
+  margin: 2rem auto;
+  padding: 2rem;
+  border: 1px solid #bde0f5;
+  border-top: 5px solid #184E52;
+  border-radius: 12px;
+  gap: 14px;
+  background-color: #dcf2ff;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.FormularioCupones h2,
+.FormularioCupones h3 {
+  margin: 0 0 8px 0;
+  text-align: center;
+  color: #184E52;
+}
+
+.FormularioCupones label {
+  font-weight: 600;
+  color: #184E52;
+  font-size: 0.95rem;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.FormularioCupones input {
+  padding: 0.65rem 0.85rem;
+  border: 1px solid #a8d5f0;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: #ffffff;
+  color: #333;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.FormularioCupones input:focus {
+  outline: none;
+  border-color: #2980b9;
+  box-shadow: 0 0 0 3px rgba(41, 128, 185, 0.2);
+}
+
+.FormularioCupones input:disabled {
+  background-color: #e9ecef;
+  color: #6c757d;
+  cursor: not-allowed;
+}
+
+.FormularioCupones button[type="submit"] {
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.2rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.FormularioCupones button[type="submit"]:hover {
+  background-color: #2ecc71;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 500px) {
+  .FormularioCupones {
+    padding: 1.25rem;
+    margin: 1.5rem auto;
+  }
 }

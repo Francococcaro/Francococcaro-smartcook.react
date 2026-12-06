@@ -1,7 +1,6 @@
 .header {
   background-color: #dcf2ff;
   padding: 10px;
-  text-align: center;
   color: white;
   display: flex;
   flex-wrap: wrap;
@@ -14,58 +13,118 @@
 .contenedor {
   display: flex;
   align-items: center;
-  font-size: 2rem;
+  gap: 10px;
   color: #63565c;
   text-decoration: none;
 }
+.contenedor h1 {
+  font-size: 2rem;
+  margin: 0;
+}
 .img {
   width: auto;
-  height: 100px;
+  height: 85px;
+  transition: transform 0.2s ease;
+}
+.img:hover {
+  transform: scale(1.05);
 }
 .NavBar {
   display: flex;
   list-style: none;
-  font-size: 1.2rem;
+  font-size: 1.1rem;
   color: #63565c;
   align-items: center;
   flex-wrap: wrap;
+  gap: 8px;
+}
+.NavBar li {
+  list-style: none;
 }
 .a {
-  list-style: none;
-  padding: 10px;
-  margin: 10px;
-  font-size: 1.2rem;
+  padding: 8px 14px;
+  font-size: 1.1rem;
+  font-weight: 500;
   text-decoration: none;
   color: inherit;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.a:hover {
+  background-color: rgba(255, 255, 255, 0.6);
+  color: #2980b9;
 }
 .carrito {
-  list-style: none;
-  padding: 10px;
-  margin: 10px;
-  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  margin: 0 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
   text-decoration: none;
   color: inherit;
-  border: 1px solid #f9cbc4;
+  background-color: rgba(255, 255, 255, 0.5);
+  border: 2px solid #f9cbc4;
+  border-radius: 20px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.carrito:hover {
+  background-color: #f9cbc4;
+  transform: translateY(-1px);
+}
+.carrito span {
+  background-color: #c0392b;
+  color: white;
+  font-size: 0.85rem;
+  padding: 2px 7px;
+  border-radius: 50%;
+}
+.NavBar span {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0 8px;
+  color: #2980b9;
+}
+.NavBar button {
+  background-color: #c0392b;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.NavBar button:hover {
+  background-color: #e74c3c;
 }
 
-@media (max-width: 391px) {
-  .header {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-around;
-    position: static;
-  }
-  .NavBar {
-    display: flex;
-    flex-direction: column;
-  }
-  
-}
 @media (max-width: 890px) {
   .header {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-around;
+    justify-content: center;
+    gap: 15px;
     position: static;
+  }
+
+  .NavBar {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .NavBar {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .a,
+  .carrito,
+  .NavBar button {
+    width: 80%;
+    text-align: center;
+    justify-content: center;
   }
 }

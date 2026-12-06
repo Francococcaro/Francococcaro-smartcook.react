@@ -1,5 +1,38 @@
 .container {
-    max-width: 900px;
-    margin: 2rem auto;
-    padding: 1rem;
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  border-top: 5px solid #184E52;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.container h2 {
+  margin: 0;
+  color: #184E52;
+  font-size: 1.6rem;
+  text-align: center;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid #dcf2ff;
+}
+
+/* Oculta los <br /> extra de Gestion.jsx para que el espaciado lo controle CSS */
+.container br {
+  display: none;
+}
+
+/* --- Responsive para celulares --- */
+@media (max-width: 600px) {
+  .container {
+    margin: 1rem;
+    padding: 1.25rem;
+  }
+
+  .container h2 {
+    font-size: 1.35rem;
+  }
 }

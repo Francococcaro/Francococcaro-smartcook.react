@@ -132,7 +132,9 @@ export function Carrito({}) {
       <h3>Total a pagar: ${totalFinal}</h3>
 
       <button onClick={clearCart}>Vaciar Carrito</button>
-      <button onClick={manejarPago}>Pagar</button>
+      <button onClick={manejarPago} className={styles.pago}>
+        Pagar
+      </button>
       </div>
     </div>
   );
