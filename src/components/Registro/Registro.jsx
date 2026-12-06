@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { getAuth, createUserWithEmailAndPassword } from "firebase/auth";
+import styles from "./Registro.module.css";
 
 const Registro = () => {
   const [email, setEmail] = useState("");
@@ -42,20 +43,21 @@ const Registro = () => {
     }
   };
   return (
-    <div className="auth-container">
+    <div className={styles.authContainer}>
       <h2>Crear una nueva cuenta</h2>
       <form onSubmit={handleSubmit}>
-        <div className="form-group">
-          <label>Correo Electrónico</label>
+        <div className={styles.formGroup}>
+          <label>Correo Electrónico: </label>
           <input
             type="email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
+            placeholder="smartcook@example.com"
             required
           />
         </div>
-        <div className="form-group">
-          <label>Contraseña</label>
+        <div className={styles.formGroup}>
+          <label>Contraseña: </label>
           <input
             type="password"
             value={password}
@@ -64,7 +66,7 @@ const Registro = () => {
             placeholder="Mínimo 6 caracteres"
           />
         </div>
-        {error && <p className="error-message">{error}</p>}
+        {error && <p className={styles.errorMessage}>{error}</p>}
         <button type="submit">Registrarse</button>
       </form>
     </div>
